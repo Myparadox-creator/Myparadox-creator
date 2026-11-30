@@ -1,53 +1,45 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:450a0a,50:8b0000,100:b91c1c&height=200&section=header&fontSize=32&fontColor=ffffff" width="100%" alt="Header Wave"/>
+
 <div align="center">
 
-  <!-- Custom Red-Obsidian Hardware LED Dot-Matrix Banner -->
-  <a href="https://github.com/Myparadox-creator">
-    <img src="./assets/led-banner.svg" width="100%" alt="Myparadox-creator Crimson LED Matrix Banner" />
-  </a>
-
-  <br/>
-
-  <!-- Animated Crimson Terminal Typing Strip -->
-  <a href="https://github.com/Myparadox-creator">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2800&pause=1800&color=F43F5E&center=true&vCenter=true&repeat=true&width=580&height=42&lines=%3E_Full+Stack+Developer+%7C+Systems;%3E_AI%2FML+%26+Algorithmic+Problem+Solver;%3E_Crafting+scalable+APIs+%26+smart+solutions+%E2%9A%A1;%3E_Building+things+that+actually+matter...;%3E_while(alive)+%7B+code()%3B+innovate()%3B+%7D" alt="Typing SVG" />
-  </a>
-
-  <br/><br/>
-
-  <!-- Unified Dark-Obsidian & Crimson Social Badges -->
-  <p align="center">
-    <a href="https://discord.com/channels/@me" target="_blank"><img src="https://img.shields.io/badge/Discord-11131c?style=for-the-badge&logo=discord&logoColor=f43f5e" height="28" alt="Discord" /></a>&nbsp;
-    <a href="https://www.linkedin.com/in/aditya-ranjan-satapathy-a84120340/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-11131c?style=for-the-badge&logo=linkedin&logoColor=f43f5e" height="28" alt="LinkedIn" /></a>&nbsp;
-    <a href="mailto:adityaranjanwxd@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Gmail-11131c?style=for-the-badge&logo=gmail&logoColor=f43f5e" height="28" alt="Gmail" /></a>&nbsp;
-    <a href="https://github.com/Myparadox-creator" target="_blank"><img src="https://img.shields.io/badge/GitHub-11131c?style=for-the-badge&logo=github&logoColor=f43f5e" height="28" alt="GitHub" /></a>&nbsp;
-    <a href="https://www.instagram.com/__aditya__0201/?hl=en" target="_blank"><img src="https://img.shields.io/badge/Instagram-11131c?style=for-the-badge&logo=instagram&logoColor=f43f5e" height="28" alt="Instagram" /></a>&nbsp;
-    <a href="https://x.com/AdityaRanj63937" target="_blank"><img src="https://img.shields.io/badge/X-11131c?style=for-the-badge&logo=x&logoColor=f43f5e" height="28" alt="X" /></a>
-  </p>
-
-  <br/>
-
-  <!-- Custom Self-Hosted Crimson Bento Telemetry Dashboard -->
-  <a href="https://github.com/Myparadox-creator">
-    <img src="./assets/crimson-dashboard.svg" width="100%" alt="Aditya R. Satapathy — Crimson Telemetry Dashboard" />
-  </a>
-
-</div>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:8b0000,100:b91c1c&height=200&section=header&text=ADITYA%20R.%20SATAPATHY&fontSize=40&fontColor=ffffff&animation=twinkling">
 
 <br/>
 
+<a href="https://github.com/Myparadox-creator">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=2000&color=B91C1C&center=true&vCenter=true&repeat=true&width=500&height=45&lines=full+stack+dev.+%7C+AI%2FML+%7C+Blockchain;Building+things+that+matters....;working...">
+</a>
+
+</div>
+
+<br/><br/>
+
+<p align="center">
+  <!-- Discord -->
+  <a href="https://discord.com/channels/@me" target="_blank"><img src="https://img.icons8.com/ios-filled/50/8b0000/discord-logo.png" height="48" alt="Discord" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <!-- LinkedIn -->
+  <a href="https://www.linkedin.com/in/aditya-ranjan-satapathy-a84120340/" target="_blank"><img src="https://img.icons8.com/ios-filled/50/8b0000/linkedin.png" height="48" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <!-- Gmail -->
+  <a href="mailto:adityaranjanwxd@gmail.com" target="_blank"><img src="https://img.icons8.com/ios-filled/50/8b0000/gmail.png" height="48" alt="Gmail" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <!-- GitHub -->
+  <a href="https://github.com/Myparadox-creator" target="_blank"><img src="https://img.icons8.com/ios-filled/50/8b0000/github.png" height="48" alt="GitHub" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <!-- Instagram -->
+  <a href="https://www.instagram.com/__aditya__0201/?hl=en" target="_blank"><img src="https://img.icons8.com/ios-filled/50/8b0000/instagram-new.png" height="48" alt="Instagram" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <!-- Twitter / X -->
+  <a href="https://x.com/AdityaRanj63937" target="_blank"><img src="https://cdn.simpleicons.org/x/8b0000" height="48" alt="Twitter" /></a>
+</p>
+
+### My ELUSOC 2026 Badges!🎖️
+
 ---
 
-### My ELUSOC 2026 Badges! 🎖️
-
-<div align="center">
-  <a href="https://www.edulinkup.dev/elusoc/profile/Myparadox-creator">
-    <img src="https://www.edulinkup.dev/elusoc/images/ticket/spawnling.png" width="60" alt="Spawnling" />
-    <img src="https://www.edulinkup.dev/elusoc/images/ticket/stone_coder.png" width="60" alt="Stone Coder" />
-    <img src="https://www.edulinkup.dev/elusoc/images/ticket/iron_developer.png" width="60" alt="Iron Developer" />
-    <img src="https://www.edulinkup.dev/elusoc/images/ticket/gold_engineer.png" width="60" alt="Gold Engineer" />
-    <img src="https://www.edulinkup.dev/elusoc/images/ticket/diamond_architect.png" width="60" alt="Diamond Architect" />
-  </a>
-</div>
+<a href="https://www.edulinkup.dev/elusoc/profile/Myparadox-creator">
+  <img src="https://www.edulinkup.dev/elusoc/images/ticket/spawnling.png" width="60" alt="Spawnling" />
+  <img src="https://www.edulinkup.dev/elusoc/images/ticket/stone_coder.png" width="60" alt="Stone Coder" />
+  <img src="https://www.edulinkup.dev/elusoc/images/ticket/iron_developer.png" width="60" alt="Iron Developer" />
+  <img src="https://www.edulinkup.dev/elusoc/images/ticket/gold_engineer.png" width="60" alt="Gold Engineer" />
+  <img src="https://www.edulinkup.dev/elusoc/images/ticket/diamond_architect.png" width="60" alt="Diamond Architect" />
+</a>
 
 ---
 
@@ -127,6 +119,7 @@ collaboration: open source · team projects · hackathons
 </table>
 <!-- ACHIEVEMENTS:END -->
 
+
 <p align="center">
   <sub>Automatically verified from the public GitHub achievements profile.</sub>
 </p>
@@ -138,7 +131,7 @@ collaboration: open source · team projects · hackathons
 ---
 
 <div align="left">
-
+  
 ## 🛠️ Tech Stack
 
 | Category | Technologies | Icons |
@@ -151,13 +144,41 @@ collaboration: open source · team projects · hackathons
 | **Database & Cloud** | MySQL, MongoDB, Firebase | <img src="https://skillicons.dev/icons?i=mysql,mongodb,firebase&theme=dark" height="35" alt="Database & Cloud"/> |
 | **DevOps & Version Control** | Docker, Git | <img src="https://skillicons.dev/icons?i=docker,git&theme=dark" height="35" alt="DevOps"/> |
 
+---
+
+## 📈The Numbers
+
+  <!-- Side-by-Side: Crimson GitHub Stats + Most Used Languages (Fixed Mirror) -->
+  <a href="https://github.com/Myparadox-creator">
+    <img src="https://github-stats-extended.vercel.app/api?username=Myparadox-creator&show_icons=true&hide_border=true&rank_icon=github&bg_color=090a0f&title_color=ef4444&icon_color=b91c1c&text_color=e2e8f0&ring_color=ef4444&card_width=420" height="180" alt="GitHub Stats" />
+  </a>
+  <a href="https://github.com/Myparadox-creator">
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Myparadox-creator&layout=compact&langs_count=8&hide=html,css,scss&hide_border=true&bg_color=090a0f&title_color=ef4444&text_color=e2e8f0&card_width=330" height="180" alt="Most Used Languages" />
+  </a>
+
+  <!-- Center: Crimson Streak Stats Card -->
+  <a href="https://github.com/Myparadox-creator">
+    <img src="https://streak-stats.demolab.com?user=Myparadox-creator&hide_border=true&background=090a0f&stroke=8b000033&ring=b91c1c&fire=ef4444&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ef4444&sideLabels=94a3b8&dates=94a3b8" height="180" alt="GitHub Streak" />
+  </a>
+
 </div>
+
+<br/><br/>
 
 ---
 
-<div align="center">
+<br/>
 
-## Contribution Snake 🐍
+<div align="center">
+  <!-- Custom Cyber-Crimson Profile Details Card with Glowing Red Graph -->
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Myparadox-creator&theme=tokyonight&chart_color=e11d48&border_color=27272a&bg_color=090a0f&title_color=ffffff&icon_color=f43f5e&text_color=94a3b8" width="85%" alt="Profile Summary Card" />
+</div>
+
+<br/><br/>
+
+---
+
+## Contribution Snake🐍
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myparadox-creator/Myparadox-creator/output/github-contribution-grid-snake-dark.svg">
@@ -165,11 +186,12 @@ collaboration: open source · team projects · hackathons
   <img alt="Snake contribution graph" src="https://raw.githubusercontent.com/Myparadox-creator/Myparadox-creator/output/github-contribution-grid-snake.svg">
 </picture>
 
+</div>
 <br/><br/>
 
 ---
 
-## Contribution Arcade 🕹️
+## Contribution Arcade🕹️
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myparadox-creator/Myparadox-creator/output/pacman-contribution-graph-dark.svg">
@@ -177,9 +199,6 @@ collaboration: open source · team projects · hackathons
   <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/Myparadox-creator/Myparadox-creator/output/pacman-contribution-graph.svg">
 </picture>
 
-</div>
-
 ---
 
-<!-- Bottom Footer Wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090a0f,30:2e0814,65:881337,100:e11d48&height=120&section=footer" width="100%" alt="Footer Wave"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:450a0a,50:8b0000,100:b91c1c&height=120&section=footer" width="100%" alt="Blood Red Sea Wave Footer"/>
