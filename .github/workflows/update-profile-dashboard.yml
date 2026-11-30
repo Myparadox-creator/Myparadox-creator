@@ -1,0 +1,45 @@
+name: Update Crimson Profile Dashboard
+
+on:
+  schedule:
+    - cron: "15 1 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/generate_assets.py"
+      - ".github/workflows/update-profile-dashboard.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  build-telemetry-svgs:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate crimson LED banner and dashboard SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GH_PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+          LEETCODE_USERNAME: ${{ vars.LEETCODE_USERNAME || 'Myparadox-creator' }}
+          BANNER_TEXT: ${{ vars.BANNER_TEXT || github.repository_owner }}
+        run: python scripts/generate_assets.py
+
+      - name: Commit updated SVG telemetry
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/led-banner.svg assets/crimson-dashboard.svg
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: refresh crimson profile telemetry [skip ci]"
+            git push
+          fi
